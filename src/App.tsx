@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { InquiryModal } from './components/InquiryModal';
 import { QuickViewDrawer } from './components/QuickViewDrawer';
 import { SiteLayout } from './components/SiteLayout';
+import { lots } from './data/lots';
 import { AboutPage } from './pages/AboutPage';
 import { ConditionsPage } from './pages/ConditionsPage';
 import { ContactPage } from './pages/ContactPage';
@@ -24,6 +25,31 @@ export default function App() {
 
   useEffect(() => {
     setQuickViewLot(null);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    const path = location.pathname;
+    let title = 'Ptolemy & Partners Fine Antiquities';
+
+    if (path === '/') {
+      title = 'Spring Evening Sale | Ptolemy & Partners';
+    } else if (path === '/lots') {
+      title = 'Catalogue | Ptolemy & Partners';
+    } else if (path.startsWith('/lots/')) {
+      const slug = path.replace('/lots/', '');
+      const lot = lots.find((entry) => entry.slug === slug);
+      title = lot
+        ? `Lot ${lot.lotNumber}: ${lot.title} | Ptolemy & Partners`
+        : 'Catalogue | Ptolemy & Partners';
+    } else if (path === '/about') {
+      title = 'The House | Ptolemy & Partners';
+    } else if (path === '/conditions-of-sale') {
+      title = 'Conditions of Sale | Ptolemy & Partners';
+    } else if (path === '/contact') {
+      title = 'Contact | Ptolemy & Partners';
+    }
+
+    document.title = title;
   }, [location.pathname]);
 
   function openInquiry(lot: Lot, action: InquiryAction) {

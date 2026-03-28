@@ -1,0 +1,16 @@
+{
+  "name": "Ptolemy & Partners Fine Antiquities",
+  "short_name": "Ptolemy & Partners",
+  "description": "A luxury catalogue of historically impossible artifacts presented with elite confidence and questionable restraint.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f2e8",
+  "theme_color": "#5c1f21",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

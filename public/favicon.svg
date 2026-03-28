@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title>Ptolemy and Partners Fine Antiquities</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5c1f21" />
+      <stop offset="100%" stop-color="#273546" />
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d6b06a" />
+      <stop offset="100%" stop-color="#8f6429" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)" />
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="none" stroke="url(#ring)" stroke-width="3" opacity="0.9" />
+  <path d="M34 94V34h31c17 0 28 8 28 24 0 12-7 20-18 23l19 13H74L58 83h-8v11H34zm16-23h12c9 0 15-3 15-11 0-7-5-10-14-10H50v21z" fill="#f6ebda" />
+  <circle cx="92" cy="38" r="7" fill="#d6b06a" opacity="0.9" />
+</svg>
