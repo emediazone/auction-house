@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380">
+  <title>SEARCH EQUIPMENT · Plate 14</title>
+  <defs><radialGradient id="paper"><stop stop-color="#f8efd9"/><stop offset="1" stop-color="#d8c6a1"/></radialGradient><pattern id="mesh" patternUnits="userSpaceOnUse" width="4" height="4"><rect width="4" height="4" fill="#c2af8c"/><path d="m0 4 4-4" stroke="#726448" stroke-width=".7"/></pattern></defs>
+  <rect width="300" height="380" fill="url(#paper)"/><g fill="none" stroke="#68583a"><rect x="13" y="13" width="274" height="354"/><rect x="17" y="17" width="266" height="346" stroke-width=".5"/><path d="M34 59h232m-232 246h232"/></g>
+  <g text-anchor="middle" fill="#493920" font-family="Georgia,serif"><text x="150" y="45" font-size="12" letter-spacing="2">PTOLEMY &amp; PARTNERS</text><text x="150" y="330" font-size="12" letter-spacing="1.7">SEARCH EQUIPMENT</text><text x="150" y="348" font-size="9" letter-spacing="2">ARCHIVE PLATE · 14</text></g>
+  <g transform="translate(0 60)" stroke="#4e4432" stroke-width="2" stroke-linejoin="round" fill="#c8b998"><style>g text:not([x="150"]){stroke:none;fill:#3f3527;font:9px Georgia,serif;text-anchor:middle}</style><path d="M112 92V66c0-59 80-59 80 0v26" fill="none" stroke-width="7"/><path d="M112 83h79l11 18H102zM108 103h88l-8 77h-74z" /><path d="M121 109h61l-7 58h-49z" fill="#e9ce8d"/><path d="M134 111l-4 49m34-49l8 49M107 177h88l9 23H99z"/><circle cx="151" cy="188" r="6"/></g>
+</svg>

@@ -1,4 +1,5 @@
 import type { Lot, SiteSection } from '../types';
+import { acquisitions } from './acquisitions';
 
 export const houseDisclaimer =
   'This collection is a satirical creative project. No sacred relics, cryogenic liabilities, dynastic grooming implements, or catastrophic museum tickets are actually for sale.';
@@ -14,7 +15,7 @@ export const homeSections: SiteSection[] = [
   {
     id: 'sale-overview',
     eyebrow: 'Sale Overview',
-    title: 'Eight Lots, Zero Plausibility Concerns',
+    title: 'New Acquisitions, Zero Plausibility Concerns',
     body:
       'The Spring Evening Sale gathers sacred transport, imperial machinery, miracle residue, and one cryogenically weaponised anecdote into a single catalogue of serene professional misconduct.',
   },
@@ -100,7 +101,7 @@ export const lots: Lot[] = [
     orientation: 'portrait',
     estimateValue: 240000,
     scandal: 78,
-    featured: true,
+    featured: false,
   },
   {
     id: 'lot-2',
@@ -206,7 +207,7 @@ export const lots: Lot[] = [
     orientation: 'portrait',
     estimateValue: 340000,
     scandal: 95,
-    featured: true,
+    featured: false,
   },
   {
     id: 'lot-4',
@@ -312,7 +313,7 @@ export const lots: Lot[] = [
     orientation: 'landscape',
     estimateValue: 560000,
     scandal: 91,
-    featured: true,
+    featured: false,
   },
   {
     id: 'lot-6',
@@ -473,4 +474,5 @@ export const lots: Lot[] = [
     scandal: 80,
     featured: false,
   },
+  ...acquisitions,
 ];

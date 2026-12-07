@@ -27,9 +27,8 @@ export function HomePage({
           <p className="section-heading__eyebrow">Spring Evening Sale</p>
           <h1>Historically impossible. Professionally presented.</h1>
           <p className="hero__lede">
-            A luxury catalogue of eight lots spanning imperial machinery, sacred transport,
-            miracle residue, museum confusion, and one microwave whose aura should frankly
-            have legal representation.
+            A luxury catalogue of {lots.length} lots spanning imperial machinery, sacred transport,
+            and personal effects their owners could have used a day earlier.
           </p>
 
           <div className="hero__actions">
@@ -48,14 +47,14 @@ export function HomePage({
             </div>
             <div className="hero__catalogue-meta">
               <span>Warsaw saleroom</span>
-              <span>Eight lots</span>
+              <span>{lots.length} lots</span>
               <span>Display only, mercifully</span>
             </div>
           </div>
 
           <div className="hero__metrics">
             <div>
-              <span>8</span>
+              <span>{lots.length}</span>
               <p>Lots of escalating concern</p>
             </div>
             <div>
@@ -100,8 +99,8 @@ export function HomePage({
 
       <section className="content-section content-section--narrow">
         <SectionHeading
-          eyebrow="Featured Lots"
-          title="A sale catalogue assembled with conviction rather than restraint"
+          eyebrow="New Acquisitions"
+          title="Late deliveries from distinguished estates"
           intro="Each lot has been selected for decorative excellence, escalating liability, and the ability to make an otherwise normal person say an extraordinary sentence with a straight face."
         />
 

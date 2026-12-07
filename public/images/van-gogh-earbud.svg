@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380">
+  <title>STUDIO INVENTORY · Plate 20</title>
+  <defs><radialGradient id="paper"><stop stop-color="#f8efd9"/><stop offset="1" stop-color="#d8c6a1"/></radialGradient><pattern id="mesh" patternUnits="userSpaceOnUse" width="4" height="4"><rect width="4" height="4" fill="#c2af8c"/><path d="m0 4 4-4" stroke="#726448" stroke-width=".7"/></pattern></defs>
+  <rect width="300" height="380" fill="url(#paper)"/><g fill="none" stroke="#68583a"><rect x="13" y="13" width="274" height="354"/><rect x="17" y="17" width="266" height="346" stroke-width=".5"/><path d="M34 59h232m-232 246h232"/></g>
+  <g text-anchor="middle" fill="#493920" font-family="Georgia,serif"><text x="150" y="45" font-size="12" letter-spacing="2">PTOLEMY &amp; PARTNERS</text><text x="150" y="330" font-size="12" letter-spacing="1.7">STUDIO INVENTORY</text><text x="150" y="348" font-size="9" letter-spacing="2">ARCHIVE PLATE · 20</text></g>
+  <g transform="translate(0 60)" stroke="#4e4432" stroke-width="2" stroke-linejoin="round" fill="#c8b998"><style>g text:not([x="150"]){stroke:none;fill:#3f3527;font:9px Georgia,serif;text-anchor:middle}</style><g transform="rotate(22 150 120)"><path d="M158 46c36-5 57 20 45 44-5 12-15 17-25 20v72c0 25-32 26-32 2v-77c-28-3-50-14-45-36 4-18 30-28 57-25z"/><ellipse cx="126" cy="73" rx="20" ry="12" fill="url(#mesh)"/><path d="M153 180h18m-8-70v45"/></g></g>
+</svg>
