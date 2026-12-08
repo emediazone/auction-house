@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/lots", "destination": "/index.html" },
+    { "source": "/artwork", "destination": "/index.html" },
     { "source": "/lots/:slug", "destination": "/index.html" },
     { "source": "/about", "destination": "/index.html" },
     { "source": "/contact", "destination": "/index.html" },

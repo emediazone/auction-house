@@ -97,6 +97,7 @@ export function LotDetailPage({
             <div className="lot-detail__plate">
               <p className="section-heading__eyebrow">Catalogue Plate</p>
               <h2>{lot.collectionLine}</h2>
+              <a className="plate-link" href={lot.image}>Open full-size artwork</a>
             </div>
           </div>
         </div>

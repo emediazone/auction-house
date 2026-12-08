@@ -5,6 +5,7 @@ import { QuickViewDrawer } from './components/QuickViewDrawer';
 import { SiteLayout } from './components/SiteLayout';
 import { lots } from './data/lots';
 import { AboutPage } from './pages/AboutPage';
+import { ArtworkPage } from './pages/ArtworkPage';
 import { ConditionsPage } from './pages/ConditionsPage';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
@@ -41,6 +42,8 @@ export default function App() {
       title = lot
         ? `Lot ${lot.lotNumber}: ${lot.title} | Ptolemy & Partners`
         : 'Catalogue | Ptolemy & Partners';
+    } else if (path === '/artwork') {
+      title = 'The Print Room | Ptolemy & Partners';
     } else if (path === '/about') {
       title = 'The House | Ptolemy & Partners';
     } else if (path === '/conditions-of-sale') {
@@ -100,6 +103,7 @@ export default function App() {
               />
             }
           />
+          <Route path="/artwork" element={<ArtworkPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/conditions-of-sale" element={<ConditionsPage />} />
           <Route path="/contact" element={<ContactPage />} />

@@ -1,0 +1,21 @@
+# The Print Room
+
+Public register: [www.ptolemyauctionhouse.com/artwork](https://www.ptolemyauctionhouse.com/artwork).
+
+Keep the original eight plates and the approved Socrates stock illustration unchanged. Full-size plates live in `public/images/`. To refresh browsing copies, run `.\scripts\build-plate-previews.ps1` from the project root on Windows. The catalogue supplies numbers, public lot links and captions; do not number images by array position.
+
+## New poster briefs
+
+Built-in image generation, one portrait 2:3 poster per lot. Series direction: photographic antiquities still life, warm raking light, dark smoky brown, gilt border, condensed ivory serif title, parchment attribution and foot strip, and the printed house website. Keep the object and the joke legible at full size.
+
+- **PROOF OF DELIVERY, ONE PARCEL** (caesar-delivery-slip): Rome, 16 March, 44 BC.. Only a single timeworn Roman courier receipt lying flat. Absolutely no armor, weapons, hands, props or vest. Front and center, fully legible receipt. On slip print AD C. IVLIVM CAESAREM. In distinctly handwritten pen script write exactly 'Relictum apud vicinum (Brutum).' Beneath this, print 'SUBSCRIPTIO ACCIPIENTIS' and a completely blank signature rule. No marks on signature rule. Footer: "ONE FOLD. RECIPIENT SIGNATURE FIELD BLANK."
+- **PORTABLE SATELLITE NAVIGATION UNIT** (columbus-gps): From the flagship Santa María, 1492. A real chunky 1990s windscreen-mounted GPS navigator, suction mount on worn ship timber, old compass out of focus, screen shows a map coastline and final destination INDIA. Footer: "YOU HAVE ARRIVED."
+- **RECHARGEABLE LED LANTERN** (diogenes-lantern): From the private barrel of Diogenes. One clearly modern portable rechargeable LED camping lantern with a carrying handle and bright LED element on weathered wood; barrel hoops and the sunlit agora out of focus. Footer: "SEARCH STILL IN PROGRESS."
+- **WRIST-WORN FITNESS TRACKER** (sisyphus-tracker): Underworld Training Programme. One modern rectangular fitness watch, black worn band circling a small stone pedestal on steep rocky ground, in the distance a vast boulder. Watch screen reads exactly 'Almost there!' Footer: "LIFETIME ASCENT: INFINITE. NET GAIN: ZERO."
+- **SPF 50 SUNSCREEN** (icarus-sunscreen): From the flight kit of Icarus. Single unopened unbranded sun lotion bottle with intact cap, label clearly reads SPF 50. Quiet amber light, beeswax and one feather out of focus. Footer: "WAX-RESISTANCE NOT CLAIMED."
+- **TEMPERED GLASS SCREEN PROTECTOR** (moses-screen-protector): Mount Sinai. First edition.. Transparent modern tablet screen protector with spiderweb cracks, visible thin glass edges, lift-off tab. Propped against stone on dark velvet, not a phone or a pair of carved stone tablets. Footer: "WARRANTY CLAIM DENIED."
+- **CERAMIC SALT SHAKER** (mrs-lot-salt-shaker): From the household of Lot. Single ivory glazed domestic salt shaker, small perforated top, beside it just a few large salt grains. Long dark desert horizon blurred, no human bodies. Footer: "CONTENTS: MRS. LOT (PARTIAL)."
+- **IONIZATION SMOKE DETECTOR** (nero-smoke-detector): From the household fittings of Nero. Single vintage domestic circular smoke alarm lying back-up on Roman stone, the open empty battery compartment unmistakable. Subtle out-of-focus purple drapery; no fire. Footer: "HAS NEVER ONCE CHIRPED."
+- **WIRELESS EARBUD, RIGHT UNIT ONLY** (van-gogh-earbud): From the Arles studio of Vincent van Gogh. A single white modern wireless earbud, R mark visible, alone on a paint-spattered wooden studio table, warm ochre and ultramarine pigment stains, no charging case, no second earbud, no human ears. Footer: "SOLD AS SINGLE."
+- **CYCLING HELMET, SIZE LARGE** (newton-helmet): From the Woolsthorpe orchard of Isaac Newton. A modern vented bicycle helmet with loose chinstrap on a weathered orchard bench; a single apple sitting near but not on the helmet. Autumn leaves softly out of focus. Footer: "ACQUIRED ONE APPLE TOO LATE."
+- **GEL HEEL INSERT** (achilles-heel-insert): From the personal effects of Achilles. One modern translucent gel heel cup still in its unopened pharmaceutical blister pack, a single small handwritten note under the plastic reads exactly 'Just wear it.' Worn ancient Greek bronze tones behind, no people, no logos or swoosh. Footer: "ONE SUPPLIED. ONE REQUIRED."

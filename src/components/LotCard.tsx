@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { PlatePreview } from './PlatePreview';
 import type { Lot } from '../types';
 
 interface LotCardProps {
@@ -24,11 +25,13 @@ export function LotCard({
   return (
     <article className={`lot-card lot-card--${lot.orientation}`}>
       <div className="lot-card__media">
-        <img src={lot.image} alt={lot.imageAlt} loading="lazy" />
-        <div className="lot-card__stamp">{lot.status}</div>
+        <Link to={'/lots/' + lot.slug} aria-label={'Inspect lot ' + lot.lotNumber + ': ' + lot.title}>
+          <PlatePreview lot={lot} />
+        </Link>
       </div>
 
       <div className="lot-card__body">
+        <span className="lot-card__stamp">{lot.status}</span>
         <p className="lot-card__number">Lot {lot.lotNumber}</p>
         <h3>{lot.title}</h3>
         <p className="lot-card__subtitle">{lot.subtitle}</p>

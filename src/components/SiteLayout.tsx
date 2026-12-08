@@ -4,6 +4,7 @@ import { houseDisclaimer } from '../data/lots';
 const navItems = [
   { to: '/', label: 'Spring Evening Sale' },
   { to: '/lots', label: 'Catalogue' },
+  { to: '/artwork', label: 'Print Room' },
   { to: '/about', label: 'The House' },
   { to: '/conditions-of-sale', label: 'Conditions of Sale' },
   { to: '/contact', label: 'Contact' },
