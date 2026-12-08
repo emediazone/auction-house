@@ -5,12 +5,14 @@ const register: Array<Omit<Lot, 'id' | 'ctaLabel' | 'orientation' | 'featured' |
   {
     "lotNumber": 10,
     "slug": "caesar-vest",
-    "title": "Stab-Resistant Vest, Unworn, in Original Packaging",
-    "subtitle": "Ordered 1 March, Delivered 16 March, 44 BC",
+    "title": "Proof of Delivery, One Parcel",
+    "subtitle": "Rome, 16 March, 44 BC. Ink on paper.",
     "collectionLine": "Consigned by the Estate of Gaius Julius Caesar",
-    "teaser": "Body armor of impeccable stitching and tragic punctuality, still sealed in its courier sleeve with the original delivery slip: \"Left with neighbor (Brutus).\"",
+    "image": "/images/caesar-delivery-slip.svg",
+    "imageAlt": "A folded courier slip addressed to Caesar. The handwritten Latin note reads “Relictum apud vicinum (Brutum).” The recipient signature line is empty.",
+    "teaser": "Delivery slip for a stab-resistant vest ordered by Gaius Julius Caesar on 1 March. The courier records one unsuccessful attempt at the recipient’s address. Under “Disposition,” in a different hand: “Left with neighbor (Brutus).”",
     "estimate": "Estimate: 23 instalments of 10,000 sesterces",
-    "category": "Personal Effects",
+    "category": "Documentary Ephemera",
     "era": "Late Republic",
     "riskLevel": "Manageable",
     "storageDifficulty": "Modest",
@@ -18,22 +20,22 @@ const register: Array<Omit<Lot, 'id' | 'ctaLabel' | 'orientation' | 'featured' |
     "estimateValue": 230000,
     "scandal": 94,
     "condition": [
-      "Seal intact. Even the returns label is still good, subject to signature by the original purchaser."
+      "One fold. Recipient signature field blank."
     ],
     "features": [
-      "Courier sleeve and dated proof of delivery"
+      "One sheet, written on the recto only."
     ],
     "notes": [
-      "Please do not ask the neighbour to countersign."
+      "Filed by the courier under completed deliveries."
     ],
     "storage": [
-      "Lie flat; do not crease the delivery slip."
+      "Store flat in a paper sleeve."
     ],
     "shipping": [
-      "Collection preferred. We have tried their courier."
+      "Dispatched between two sheets of board. Collection in person also available."
     ],
     "idealFor": [
-      "Collectors with a working calendar"
+      "Collectors of late Republican correspondence"
     ]
   },
   {
